@@ -1,0 +1,22 @@
+Architectures: amd64
+Codename: estavel
+Date: Sat, 12 Dec 2026 11:29:58 +0000
+Label: CarinaeOS Planilha
+Origin: CarinaeOS
+Suite: estavel
+MD5Sum:
+ d5580defbf555858c892a3d941db7a9d             2925 Packages
+ 9a720a0c1c7dbfeca6d6f4a5f5484ff4              912 Packages.gz
+ 86ed916b64b2cb06c9922584fd869194              964 Packages.xz
+SHA1:
+ 2c7810d6a0e44ea2cf4cc921db1f71eb4f1afc94             2925 Packages
+ 3790ef1e519ba0c74ce2e39e8d13176f7611f87b              912 Packages.gz
+ 0b76b7db9d60760b99cf69ee937719f41e1cfe0a              964 Packages.xz
+SHA256:
+ 80f1b4717b0814d6fd2a4752e02225fab3d080a35f87d2fd85e9ebee5239d041             2925 Packages
+ 1790e1e23c081e42430f1978e213f1541415d7c6815ec5cb608c90ac44be60cd              912 Packages.gz
+ ce12a1e24fb38f96d42828379f5fe418b9520f847b6cf6632bd37117af0599ea              964 Packages.xz
+SHA512:
+ c7995f64fdb6731faaf3c213d29ae66c76ef1335464b2c6fa3c00d99f6b3b92476a110df7742c5e7fe340471332f2c5728813585110de376ca7c44843409785e             2925 Packages
+ 01892019dc8359004d8da67361a08f14ae42f36a60b5598a5462016d456bdb9fdfd7bffc60453a9be7939b4537e9f37aff44ad5805382329411c3e7c3aa332d8              912 Packages.gz
+ e730eaa79135fae147bd8695760da00a30c45184e725d36954388a8269209bbb937d9588cee8f14e6f51571c38a86f4bc15f2db651274623d8044f0567485b87              964 Packages.xz

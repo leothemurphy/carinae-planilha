@@ -1,0 +1,58 @@
+---
+File: DEP-11
+Version: '0.16'
+Origin: carinaeos-planilha
+MediaBaseUrl: https://leothemurphy.github.io/carinae-planilha
+---
+Type: desktop-application
+ID: carinae-planilha.desktop
+Package: carinae-planilha
+Name:
+  C: Carinae Planilha
+  pt: Carinae Planilha
+  pt_BR: Carinae Planilha
+Summary:
+  C: Planilhas do Excel (.xlsx) com fórmulas em português e macros
+  pt: Planilhas do Excel (.xlsx) com fórmulas em português e macros
+  pt_BR: Planilhas do Excel (.xlsx) com fórmulas em português e macros
+Description:
+  C: >-
+    <p>A folha de cálculo do CarinaeOS. Abre, edita e salva planilhas do Excel (.xlsx e .xlsm) e abre .csv, com as fórmulas em português como no Excel (SOMA, PROCV, SE…) e os mesmos atalhos de teclado.</p><p>Tem formatação condicional, tabelas, gráficos, tabelas dinâmicas, filtros, validação de dados, impressão e macros: corre as macros (VBA) do Excel, grava macros e tem um editor com passos em português para quem nunca fez uma macro.</p><p>Versão BETA: ainda não está completa e pode ter erros. Atualiza-se sozinha (avisa quando há versão nova).</p>
+  pt: >-
+    <p>A folha de cálculo do CarinaeOS. Abre, edita e salva planilhas do Excel (.xlsx e .xlsm) e abre .csv, com as fórmulas em português como no Excel (SOMA, PROCV, SE…) e os mesmos atalhos de teclado.</p><p>Tem formatação condicional, tabelas, gráficos, tabelas dinâmicas, filtros, validação de dados, impressão e macros: corre as macros (VBA) do Excel, grava macros e tem um editor com passos em português para quem nunca fez uma macro.</p><p>Versão BETA: ainda não está completa e pode ter erros. Atualiza-se sozinha (avisa quando há versão nova).</p>
+  pt_BR: >-
+    <p>A folha de cálculo do CarinaeOS. Abre, edita e salva planilhas do Excel (.xlsx e .xlsm) e abre .csv, com as fórmulas em português como no Excel (SOMA, PROCV, SE…) e os mesmos atalhos de teclado.</p><p>Tem formatação condicional, tabelas, gráficos, tabelas dinâmicas, filtros, validação de dados, impressão e macros: corre as macros (VBA) do Excel, grava macros e tem um editor com passos em português para quem nunca fez uma macro.</p><p>Versão BETA: ainda não está completa e pode ter erros. Atualiza-se sozinha (avisa quando há versão nova).</p>
+DeveloperName:
+  C: CarinaeOS
+ProjectLicense: LicenseRef-proprietary
+Url:
+  homepage: https://carinae-os.pt
+Categories:
+  - Office
+  - Spreadsheet
+Keywords:
+  C:
+    - excel
+    - planilha
+    - folha de cálculo
+    - xlsx
+    - macros
+Launchable:
+  desktop-id:
+    - carinae-planilha.desktop
+Icon:
+  cached:
+    - name: carinae-planilha_carinae-planilha.png
+      width: 64
+      height: 64
+    - name: carinae-planilha_carinae-planilha.png
+      width: 128
+      height: 128
+  remote:
+    - url: icones/carinae-planilha-128.png
+      width: 128
+      height: 128
+Releases:
+  - version: 0.9.6
+    type: development
+---

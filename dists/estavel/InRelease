@@ -1,0 +1,50 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: estavel
+Components: main
+Date: Sat, 12 Dec 2026 11:29:58 +0000
+Label: CarinaeOS Planilha
+Origin: CarinaeOS
+Suite: estavel
+MD5Sum:
+ d5580defbf555858c892a3d941db7a9d             2925 main/binary-amd64/Packages
+ 9695acc7946fbef8a86542cc9f4dcaff              912 main/binary-amd64/Packages.gz
+ e56da226771c6a8efdd30ec456eb08f5             2887 main/dep11/Components-amd64.yml
+ 6657b7bbe5758fa45da1504ed042f229              839 main/dep11/Components-amd64.yml.gz
+ 2337bcafaede95ff627bedc88d0b171f             7153 main/dep11/icons-128x128.tar.gz
+ 1e2b1edb3dd1b925230398c60d46d4cf             3609 main/dep11/icons-48x48.tar.gz
+ 01db120e880a2726d62164d803ff5c00             4157 main/dep11/icons-64x64.tar.gz
+SHA1:
+ 2c7810d6a0e44ea2cf4cc921db1f71eb4f1afc94             2925 main/binary-amd64/Packages
+ d68b3ef43e1991b641879c7725d74b070e402afb              912 main/binary-amd64/Packages.gz
+ 4fde08b2c87ba010f6e8633b56c9451942388a6c             2887 main/dep11/Components-amd64.yml
+ aa0e42ef93bd83686dce8c91112c385cc8ef5ea2              839 main/dep11/Components-amd64.yml.gz
+ 39f209299c2785648ef07afce29c8d2183f7af5f             7153 main/dep11/icons-128x128.tar.gz
+ 49876f3ed09918cbb51ff115c989bac7f9573436             3609 main/dep11/icons-48x48.tar.gz
+ 491eb9f2dedc53dce31dc3247bca320ddbd0d446             4157 main/dep11/icons-64x64.tar.gz
+SHA256:
+ 80f1b4717b0814d6fd2a4752e02225fab3d080a35f87d2fd85e9ebee5239d041             2925 main/binary-amd64/Packages
+ acadbdfa7b8e9aa130a443fbffd2914a25faa3259b5a61ebc0806bd68f08f3d7              912 main/binary-amd64/Packages.gz
+ a03ef49c3f2fa3ca7472d29d14a1bef6785473ffa207c8e1fa148e809998d23d             2887 main/dep11/Components-amd64.yml
+ 4e35dd7e9d7c033e19fc5c88337187d3ca977eab800c33fd97e42ead4b0f5162              839 main/dep11/Components-amd64.yml.gz
+ 0d6ebf6f17bbe6c69b5a059f5741b23e2bf834a4a71dfc961bb1125a93e6dabb             7153 main/dep11/icons-128x128.tar.gz
+ ad16e87aa32f38c6411a8aff2c9c51f8ca0ac2739d6b7b14a3e66916400b3e98             3609 main/dep11/icons-48x48.tar.gz
+ 72222c15f13beb5061dbf32bbe41559f36523ad325e9d8ca9eefe3e3ac8a85bf             4157 main/dep11/icons-64x64.tar.gz
+SHA512:
+ c7995f64fdb6731faaf3c213d29ae66c76ef1335464b2c6fa3c00d99f6b3b92476a110df7742c5e7fe340471332f2c5728813585110de376ca7c44843409785e             2925 main/binary-amd64/Packages
+ fc21f61df773fdfc3697b9d7e1f2ac33bd10026fe14eed6c8ef5379235865dda24cb197ce44b1bfa71f14f039544fdfb5d3d8b0a6fc3049826fcd9bd3097c2c5              912 main/binary-amd64/Packages.gz
+ 2581ade943937d83e7ec3bb7be98a8d475f3716c59011b7fbfc478b11ad707e66faa4797bfdbb805afd49b6549bb2ff95a68a857038b7c5257160e4563705635             2887 main/dep11/Components-amd64.yml
+ eda493af36b6ad5445fb7ed8c54abce6b33cdd164cf34ff8e50bde9c7cdec9ca44ad60fdad9e3c12fed1081a74d87e986b558b345b5be57e8cb0be015c91c055              839 main/dep11/Components-amd64.yml.gz
+ af189da3f12cb0cfc8b09d2ba131cdba396a448c43dd6f9ecab6b9ad7f9b774a3fadd25219fd1b43df11d3a338c3a7f7ff71b66db33ad9cc56d608c2b93da5bb             7153 main/dep11/icons-128x128.tar.gz
+ 8e2817ed57986d73989e8f10c8dbb16d093f3561db84d88df11a9aa646667e52feab82c02ec1054bb027c8efbba0474901a88bbabdd1bfcec429c88b85f38a91             3609 main/dep11/icons-48x48.tar.gz
+ 4623a926fbf6e51ff773b04f14c3db0f0c369f88a97002b1d6c178a35d0dd1359a43d17df7fb20147ba6809a2b904b1e92ad9d01b55dfa2da4d3881c2227af0c             4157 main/dep11/icons-64x64.tar.gz
+-----BEGIN PGP SIGNATURE-----
+
+iJkEARYKAEEWIQTXZanIfG/1XzFZEa6cGtloQPbucQUCax0wNiMccmVwb3NpdG9y
+aW8tcGxhbmlsaGFAY2FyaW5hZS1vcy5wdAAKCRCcGtloQPbucZWwAQDr1LZKAgqC
+xDoYLOeHKjtKhSfq/rBcGYSqeXPwUoj/bgEA67xwUS4BmiEGZaIHEElt3zcX59UA
+7gmtN9XTPjlmwAE=
+=ReWo
+-----END PGP SIGNATURE-----

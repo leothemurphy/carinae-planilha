@@ -1,0 +1,214 @@
+{
+ "versao": "0.9.6",
+ "estado": "beta",
+ "data": "12/12/2026",
+ "novidades": [
+  "Exibir › Modos Personalizados: guardar e mostrar vistas do livro com um nome",
+  "As caixas do separador Exibir seguem sempre o estado real"
+ ],
+ "historico": [
+  {
+   "versao": "0.9.5",
+   "data": "12/12/2026",
+   "novidades": [
+    "Exibir › Dividir fica gravado no ficheiro e volta igual ao abrir (também no Excel)"
+   ]
+  },
+  {
+   "versao": "0.9.4",
+   "data": "12/12/2026",
+   "novidades": [
+    "Arquivo › Opções completa: Geral, Fórmulas, Dados, Revisão de Texto, Avançado, Faixa de Opções, Acesso Rápido e Suplementos",
+    "Formulário de Dados e Adicionais › Sistemas (ecrãs feitos por cima de uma lista)",
+    "Funções novas: AGREGAR, AGRUPARPOR, PIVOTARPOR, INFODADOSTABELADINÂMICA, FILTROXML, CONVERTEREURO e outras",
+    "União e interseção de referências e função pelo nome como LAMBDA, como no Excel 365",
+    "F5 / Ctrl+G: Ir para e Ir para Especial",
+    "Triângulo verde de verificação de erros com o menu do Excel",
+    "Cálculo iterativo e estilo de referência L1C1, gravados no ficheiro",
+    "Exibir › Dividir: a janela em painéis que rolam sozinhos"
+   ]
+  },
+  {
+   "versao": "0.9.3",
+   "data": "11/12/2026",
+   "novidades": [
+    "Desfazer depois de excluir linhas ou colunas repõe tudo (antes ficavam #REF! nas fórmulas)",
+    "Os filtros guardam as escolhas ao gravar e abrem como estavam",
+    "O livro abre na célula e na posição onde o Excel o deixou",
+    "Datas no formato curto como o Excel em Portugal (dd/mm/aaaa)",
+    "A caixa da fonte mostra fontes novas como Aptos Narrow",
+    "Inserir e excluir linhas mais rápido em folhas grandes"
+   ]
+  },
+  {
+   "versao": "0.9.2",
+   "data": "11/12/2026",
+   "novidades": [
+    "Gráficos de hierarquia: Mapa de Árvore e Explosão Solar",
+    "Pizza de Pizza e Barra de Pizza",
+    "Gráficos de Ações (Máximo-Mínimo-Fecho e Abertura-Máximo-Mínimo-Fecho)"
+   ]
+  },
+  {
+   "versao": "0.9.1",
+   "data": "11/12/2026",
+   "novidades": [
+    "Gráficos com categorias em vários níveis (ex.: Ano e Trimestre)",
+    "Folha de gráfico: Mover Gráfico › Nova folha",
+    "Escrever o título diretamente no gráfico"
+   ]
+  },
+  {
+   "versao": "0.9.0",
+   "data": "11/12/2026",
+   "novidades": [
+    "Consultas compatíveis com o Excel: são gravadas como o Power Query do Excel, e as consultas de um .xlsx do Excel passam para a planilha. Novo: Editor Avançado (código M), Parâmetros, Coluna Condicional, Coluna Dinâmica e mais",
+    "Gráficos: abas Estrutura do Gráfico e Formatar, botões +, pincel e filtro ao lado do gráfico; clique numa parte do gráfico e duplo clique para a formatar (eixos, rótulos, título, legenda, grade)",
+    "Gráficos: barras de erro, escala logarítmica, limites e formato dos eixos, ordem inversa, esconder séries pelo filtro",
+    "Gráficos novos: Cascata, Histograma, Pareto, Caixa e Bigodes, Funil, Radar e Bolhas (Inserir › Gráficos)"
+   ]
+  },
+  {
+   "versao": "0.8.0",
+   "data": "11/12/2026",
+   "novidades": [
+    "Obter Dados: trazer dados de CSV, Excel, JSON, XML, PDF, pasta, SQLite, web ou de uma tabela do livro",
+    "Editor de Consultas (como o Power Query): filtrar, ordenar, agrupar, mesclar, acrescentar, dividir colunas, colunas personalizadas e mais — com Passos Aplicados",
+    "Painel Consultas e Conexões e botão Atualizar Tudo: as consultas ficam guardadas no ficheiro e atualizam-se quando quiser"
+   ]
+  },
+  {
+   "versao": "0.7.1",
+   "data": "11/12/2026",
+   "novidades": [
+    "Mais rápida: ao escrever numa célula recalcula só as fórmulas que dependem dela (como o Excel), não o livro todo",
+    "Mais rápida: SOMASE, CONT.SE, PROCV e comparações de números até 5 vezes mais depressa"
+   ]
+  },
+  {
+   "versao": "0.7.0",
+   "data": "10/12/2026",
+   "novidades": [
+    "Macros: janela Macro (Alt+F8) com Executar, Editar, Criar, Excluir e Opções (tecla de atalho Ctrl+letra)",
+    "Macros: Editor de Macros (Alt+F11) com «passos» em português que escrevem o código sozinho",
+    "Macros: Gravar Macro, como no Excel (e Usar Referências Relativas)",
+    "Macros: botões na folha que executam macros; pergunta antes de correr macros de ficheiros de fora"
+   ]
+  },
+  {
+   "versao": "0.6.0",
+   "data": "10/12/2026",
+   "novidades": [
+    "Macros: Desenvolvedor › Macros (Alt+F8) já executa as macros VBA dentro da Carinae, sem Excel",
+    "Macros: MsgBox e InputBox aparecem como janelas normais; Cancelar ou Esc interrompe a macro",
+    "Macros: Range, Cells, Worksheets, If, For, Do, Select Case, With, erros (On Error) e as funções de texto, data e Format"
+   ]
+  },
+  {
+   "versao": "0.5.2",
+   "data": "10/12/2026",
+   "novidades": [
+    "Gráficos: Combinação (colunas e linha no eixo secundário), Alternar Linha/Coluna, Linha de Tendência (linear, exponencial, logarítmica, polinomial, potência, média móvel), cor de cada série e ligar/desligar as linhas de grade. Botão direito no gráfico › Formatar Séries de Dados."
+   ]
+  },
+  {
+   "versao": "0.5.1",
+   "data": "10/12/2026",
+   "novidades": [
+    "Macros (VBA): um .xlsm aberto e salvo na planilha guarda as macros igual, e o Excel continua a corrê-las. Antes perdiam-se. Um livro com macros é sempre salvo como .xlsm.",
+    "Nova aba Desenvolvedor: Visual Basic (Alt+F11) mostra o código das macros; Macros (Alt+F8) mostra a lista; Inserir controles de formulário. Executar macros aqui ainda não: vem a seguir."
+   ]
+  },
+  {
+   "versao": "0.5.0",
+   "data": "10/12/2026",
+   "novidades": [
+    "A planilha abre ficheiros do Excel 97–2003 (.xls) e do LibreOffice (.ods): folhas, valores, datas, fórmulas (convertidas para português, como se fossem escritas aqui) e células mescladas. Ao salvar, grava um .xlsx novo ao lado; o ficheiro original fica igual.",
+    "Ainda não vêm desses ficheiros: cores, fontes, bordas, larguras das colunas, formatos de número (só as datas) e gráficos."
+   ]
+  },
+  {
+   "versao": "0.4.9",
+   "data": "10/12/2026",
+   "novidades": [
+    "Lista suspensa (controle de formulário) sem itens: clicar já não mostra uma mensagem, como no Excel."
+   ]
+  },
+  {
+   "versao": "0.4.8",
+   "data": "10/12/2026",
+   "novidades": [
+    "Controles de formulário vindos do Excel (caixa de seleção, botão de opção…) já não aparecem com o texto em duplicado: o Excel guarda uma cópia escondida de cada controle, que agora fica escondida também aqui (e continua no ficheiro ao salvar)."
+   ]
+  },
+  {
+   "versao": "0.4.7",
+   "data": "10/12/2026",
+   "novidades": [
+    "Gráficos: ao salvar, os valores dos gráficos vão dentro do ficheiro, como o Excel faz. Antes o Excel mostrava só a moldura do gráfico, sem barras.",
+    "Gráficos: colunas só com texto (ex.: Região) já não viram séries de barras vazias; só as colunas com números, como no Excel.",
+    "Números complexos muito pequenos escritos como no Excel (0,0000000000000001)."
+   ]
+  },
+  {
+   "versao": "0.4.6",
+   "data": "10/12/2026",
+   "novidades": [
+    "Formatos da região do sistema, como o Excel no Windows: com a região de Portugal, o botão de moeda e os formatos Moeda e Contábil usam o euro (1 234,57 €); com a do Brasil, o real (R$ 1.234,57). As fórmulas continuam em português.",
+    "MOEDA, DEF.NÚM.DEC e os números complexos escrevem os números com os separadores da região (1 234,57 €, -1 200 €, 9,5+2i), iguais ao Excel."
+   ]
+  },
+  {
+   "versao": "0.4.5",
+   "data": "10/12/2026",
+   "novidades": [
+    "Ficheiros mais compatíveis com o Excel: 8 funções novas (DIAS, DIATRABALHOTOTAL.INTL, DIATRABALHO.INTL, IMSECH, PERCENTOF, DIST.GAMA, PREVISÃO.LINEAR, GAUSS) eram salvas de uma forma que o Excel não reconhecia e mostrava #NOME?; TETO e LNGAMA também ficam como o Excel espera.",
+    "Células com erros que só a planilha conhece (#ERRO!, #CIRC!) são salvas com um erro que o Excel entende, para o Excel não pedir para reparar o ficheiro.",
+    "Números complexos (IMPOT, etc.) escritos como no Excel: 15 algarismos e notação científica nos muito pequenos (1,22E-16)."
+   ]
+  },
+  {
+   "versao": "0.4.4",
+   "data": "10/12/2026",
+   "novidades": [
+    "A planilha passa a estar marcada como BETA (ainda não está completa e pode ter erros): etiqueta na faixa de cima, no título da janela e em Arquivo → Conta.",
+    "Exibir: Modos de Exibição (Normal e Visualização da Quebra de Página) e, em Mostrar, Barra de Fórmulas e Títulos (esconder as letras das colunas e os números das linhas), como no Excel.",
+    "Layout da Página → Largura: 1 página agora deixa a Altura em Automático (antes ficava 1 página e encolhia demais).",
+    "Revistas as abas Layout da Página, Fórmulas, Revisão e Exibir: 74 botões e menus experimentados."
+   ]
+  },
+  {
+   "versao": "0.4.3",
+   "data": "10/12/2026",
+   "novidades": [
+    "Opções de Colagem «(Ctrl)»: depois de colar aparece o botão no canto. Clique nele (ou carregue só em Ctrl) e escolha: Fórmulas, Valores, Transpor, Sem Bordas, Manter Larguras, Formatação, Colar Vínculo… — também pela letra, como no Excel.",
+    "Área de Transferência: Colar ▾ → Área de Transferência… abre o painel com as últimas 24 cópias. Clique numa para a colar; Colar Tudo e Limpar Tudo."
+   ]
+  },
+  {
+   "versao": "0.4.2",
+   "data": "10/12/2026",
+   "novidades": [
+    "Salvamento Automático: interruptor na faixa de cima (como no Excel). Com ele ligado, um livro já salvo grava-se sozinho uns segundos depois de cada alteração.",
+    "AutoRecuperação: a cada 5 minutos (muda-se em Arquivo → Opções → Salvar) fica guardada uma cópia de segurança do livro, com as 5 últimas versões.",
+    "Recuperação de Documentos: se a planilha fechar de repente, ao abrir outra vez aparece à esquerda o painel com as versões guardadas e o original. Clique numa versão para a abrir.",
+    "Fechou sem salvar? A última versão fica 4 dias em Arquivo → Recuperar Não Salvas."
+   ]
+  },
+  {
+   "versao": "0.4.1",
+   "data": "10/12/2026",
+   "novidades": [
+    "Novidades mostra tudo o que muda desde a sua versão (também quando salta várias versões); sem atualização à espera, mostra o que trouxe a versão que tem."
+   ]
+  },
+  {
+   "versao": "0.4.0",
+   "data": "10/12/2026",
+   "novidades": [
+    "Agora é um programa normal do sistema (pacote .deb) e recebe as versões novas sozinho: a planilha avisa «ATUALIZAÇÃO DISPONÍVEL» e instala com «Atualizar agora».",
+    "Arquivo → Conta: versão da planilha, Verificar se há atualizações, Ver novidades."
+   ]
+  }
+ ]
+}

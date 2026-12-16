@@ -1,0 +1,66 @@
+Package: carinae-planilha
+Version: 0.9.29
+Architecture: amd64
+Maintainer: CarinaeOS <repositorio-planilha@carinae-os.pt>
+Installed-Size: 73996
+Depends: libbrotli1, libbz2-1.0, libc6, libexpat1, libfontconfig1, libfreetype6, libgcc-s1, libpng16-16t64, zlib1g, pkexec
+Recommends: fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2, xdg-utils, curl
+Suggests: hunspell-pt-br, mythes-pt-br, python3, python3-openpyxl, python3-keyring
+Filename: pool/carinae-planilha_0.9.29_amd64.deb
+Size: 18838880
+MD5sum: 3abdfb70c072596332b223ed9cd12aa7
+SHA1: 8700b769b3d659b3c2e0318aafe6c963c24a1f17
+SHA256: 282389a471f2f2e27e35c93420a4b69fc7971a1da58e4cd730213f74e06c8947
+Section: editors
+Priority: optional
+Homepage: https://carinae-os.pt
+Description: Carinae Planilha (Beta) — a folha de cálculo do CarinaeOS
+ Abre, edita e salva planilhas do Excel (.xlsx) e .csv, com as fórmulas em
+ português do Brasil como no Excel. Feita em Rust (motor IronCalc).
+ .
+ Versão BETA: ainda não está completa e pode ter erros.
+
+Package: carinae-planilha
+Version: 0.9.30
+Architecture: amd64
+Maintainer: CarinaeOS <repositorio-planilha@carinae-os.pt>
+Installed-Size: 73996
+Depends: libbrotli1, libbz2-1.0, libc6, libexpat1, libfontconfig1, libfreetype6, libgcc-s1, libpng16-16t64, zlib1g, pkexec
+Recommends: fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2, xdg-utils, curl
+Suggests: hunspell-pt-br, mythes-pt-br, python3, python3-openpyxl, python3-keyring
+Filename: pool/carinae-planilha_0.9.30_amd64.deb
+Size: 18843632
+MD5sum: b9ac87944dfd869eaba065607b1a0682
+SHA1: 2fa649e5846b85b9148bb9895f3af6501829381c
+SHA256: a507e367a0e887d65a6aa344df4df4712cc262847770e3c4d2a0f7032840040e
+Section: editors
+Priority: optional
+Homepage: https://carinae-os.pt
+Description: Carinae Planilha (Beta) — a folha de cálculo do CarinaeOS
+ Abre, edita e salva planilhas do Excel (.xlsx) e .csv, com as fórmulas em
+ português do Brasil como no Excel. Feita em Rust (motor IronCalc).
+ .
+ Versão BETA: ainda não está completa e pode ter erros.
+
+Package: carinae-planilha
+Version: 0.9.31
+Architecture: amd64
+Maintainer: CarinaeOS <repositorio-planilha@carinae-os.pt>
+Installed-Size: 74000
+Depends: libbrotli1, libbz2-1.0, libc6, libexpat1, libfontconfig1, libfreetype6, libgcc-s1, libpng16-16t64, zlib1g, pkexec
+Recommends: fonts-crosextra-carlito, fonts-crosextra-caladea, fonts-liberation2, xdg-utils, curl
+Suggests: hunspell-pt-br, mythes-pt-br, python3, python3-openpyxl, python3-keyring
+Filename: pool/carinae-planilha_0.9.31_amd64.deb
+Size: 18839920
+MD5sum: 08e96dbc4634cfb271b0daabc6925fb4
+SHA1: 736819ab71ec82071d54ae998bdf928761f2e332
+SHA256: 719f2b8877706f27da3c944d9b1f72a06956cf92419b42e2f0a7587888b65cdd
+Section: editors
+Priority: optional
+Homepage: https://carinae-os.pt
+Description: Carinae Planilha (Beta) — a folha de cálculo do CarinaeOS
+ Abre, edita e salva planilhas do Excel (.xlsx) e .csv, com as fórmulas em
+ português do Brasil como no Excel. Feita em Rust (motor IronCalc).
+ .
+ Versão BETA: ainda não está completa e pode ter erros.
+

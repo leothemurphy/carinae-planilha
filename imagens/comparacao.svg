@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="760" height="340" rx="12" fill="#ffffff"/>
+<text x="24" y="36" font-size="18" font-weight="700" fill="#2b2140">Proximidade ao Excel no dia a dia</text>
+<text x="24" y="56" font-size="12" fill="#6b6380">fórmulas, formatar, tabelas, filtros, gráficos, imprimir</text>
+<line x1="170.0" y1="64" x2="170.0" y2="290" stroke="#ece8f3"/>
+<text x="170.0" y="308" font-size="11" fill="#8a8299" text-anchor="middle">0 %</text>
+<line x1="297.5" y1="64" x2="297.5" y2="290" stroke="#ece8f3"/>
+<text x="297.5" y="308" font-size="11" fill="#8a8299" text-anchor="middle">25 %</text>
+<line x1="425.0" y1="64" x2="425.0" y2="290" stroke="#ece8f3"/>
+<text x="425.0" y="308" font-size="11" fill="#8a8299" text-anchor="middle">50 %</text>
+<line x1="552.5" y1="64" x2="552.5" y2="290" stroke="#ece8f3"/>
+<text x="552.5" y="308" font-size="11" fill="#8a8299" text-anchor="middle">75 %</text>
+<line x1="680.0" y1="64" x2="680.0" y2="290" stroke="#ece8f3"/>
+<text x="680.0" y="308" font-size="11" fill="#8a8299" text-anchor="middle">100 %</text>
+<text x="158" y="90.0" font-size="14" text-anchor="end" fill="#2b2140" font-weight="700">Carinae Planilha</text>
+<rect x="170" y="70" width="433.5" height="30" rx="5" fill="#5b2c8f"/>
+<rect x="598.5" y="70" width="20.3" height="30" rx="5" fill="#5b2c8f" opacity="0.45"/>
+<text x="626.8" y="90.0" font-size="13" font-weight="600" fill="#2b2140">85–88 %</text>
+<text x="158" y="136.0" font-size="14" text-anchor="end" fill="#2b2140">OnlyOffice</text>
+<rect x="170" y="116" width="433.5" height="30" rx="5" fill="#b7a9cc"/>
+<rect x="598.5" y="116" width="20.3" height="30" rx="5" fill="#b7a9cc" opacity="0.45"/>
+<text x="626.8" y="136.0" font-size="13" font-weight="600" fill="#2b2140">85–88 %</text>
+<text x="158" y="182.0" font-size="14" text-anchor="end" fill="#2b2140">LibreOffice Calc</text>
+<rect x="170" y="162" width="433.5" height="30" rx="5" fill="#b7a9cc"/>
+<text x="611.5" y="182.0" font-size="13" font-weight="600" fill="#2b2140">85 %</text>
+<text x="158" y="228.0" font-size="14" text-anchor="end" fill="#2b2140">WPS Office</text>
+<rect x="170" y="208" width="433.5" height="30" rx="5" fill="#b7a9cc"/>
+<text x="611.5" y="228.0" font-size="13" font-weight="600" fill="#2b2140">85 %</text>
+<text x="158" y="274.0" font-size="14" text-anchor="end" fill="#2b2140">Google Sheets</text>
+<rect x="170" y="254" width="382.5" height="30" rx="5" fill="#b7a9cc"/>
+<text x="560.5" y="274.0" font-size="13" font-weight="600" fill="#2b2140">75 %</text>
+</svg>
